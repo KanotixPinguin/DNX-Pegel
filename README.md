@@ -1,5 +1,18 @@
 # DNX Pegel (`v1.0.0` / `waterfall_pro.js v6.62`)
 
+<!-- DNX-INTEGRATION-UPDATE -->
+## Aktueller Integrationsstand
+
+Dokumentierter Integrationsabgleich: Receiver-/Fenstergeometrie, Frequenzdarstellung und Anzeigeaktionen bleiben von RF-Bedienung getrennt. Der eigenständige Pegelalgorithmus wird nicht als neu implementiert ausgegeben.
+
+- [Änderungen, Funktionsstatus und bekannte offene Fehler](docs/INTEGRATION-UPDATE.md)
+- [Integration, Abhängigkeiten und öffentliche Platzhalter](docs/INTEGRATION-SETUP.md)
+- [Vollständige öffentliche Hilfeübersicht](https://github.com/KanotixPinguin/OWRXP-DNX/blob/main/docs/HELP-OVERVIEW.md)
+
+**Integrationsquellen, kein neues universelles Standalone-Release.** Bestehende Installer und Release-Tags bleiben getrennt. Keine privaten Geräte-/Kontodaten und keine automatische Receiver-/Dienstaktivierung.
+<!-- /DNX-INTEGRATION-UPDATE -->
+
+
 <!-- DNX-DISCLAIMER-START -->
 > **Wichtiger Hinweis / Vollständige Distanzierung (Hobby-Mod-Mode)**
 >
